@@ -16,7 +16,7 @@ spec:
         - name: hr-management-app
           image: kartiksarma713/hr-app-kartik:v1.1.0
           ports:
-            containerPort: 3000
+            - containerPort: 3000
           env:
             - name: MONGODB_URI
               value: "mongodb://rootuser:rootpassword@localhost:27017/hr_system?authSource=rootuser"
